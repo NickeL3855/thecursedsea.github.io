@@ -48,3 +48,45 @@ header li:hover{
     transform: translateX(-5px);
 
 }
+
+@media screen and (max-width:768px){
+
+    header{
+
+        display: grid;
+
+    }
+
+    h1{
+
+        margin: auto auto auto auto;
+        font-size: 4rem;
+
+    }
+
+    header nav{
+
+        margin: auto auto auto auto;
+
+    }
+
+    header ul{
+
+        display: flex;
+
+    }
+
+    header li{
+
+        margin: 0 15px 0 15px;
+        font-size: 1.5rem;
+
+    }
+
+    header li:hover {
+
+        transform: translateY(3px);
+
+    }
+
+}
