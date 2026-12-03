@@ -1,0 +1,144 @@
+h1{
+
+    font-family: "Windlass", sans-serif;
+    margin: auto 0 auto 0;
+    font-size: 2.25rem;
+
+}
+
+body{
+
+    background: #ffeedd;
+
+}
+
+li, h2, h3{
+
+    font-family: "Ruslan Display", sans-serif;
+
+}
+
+h2{
+
+    font-size: 1.75rem;
+
+}
+
+h3{
+
+    font-size: 1.5rem;
+
+}
+
+p{
+
+    font-family: "Century Gothic";
+    font-weight: 600;
+    font-size: 1.25rem;
+
+}
+
+header{
+
+    border: 1px solid black;
+    box-shadow: 5px 10px #703000;
+    background: #f4bf80;
+    padding: 0 30px 0 30px;
+    display: flex;
+
+}
+
+header nav{
+
+    text-decoration: none;
+    margin: auto 0 auto auto;
+
+}
+
+header li{
+
+    list-style: none;
+    margin: 3px 0 3px 0;
+    transition: 0.3s;
+    font-size: 1.25rem;
+
+}
+
+header a{
+
+    color: black;
+    text-decoration: none;
+
+}
+
+header li:hover{
+
+    transform: translateX(-5px);
+
+}
+
+@media screen and (max-width:768px){
+
+    header{
+
+        display: grid;
+
+    }
+
+    h1{
+
+        margin: auto auto auto auto;
+        font-size: 3rem;
+
+    }
+
+    header nav{
+
+        margin: auto auto auto auto;
+
+    }
+
+    header ul{
+
+        display: flex;
+
+    }
+
+    header li{
+
+        margin: 0 15px 0 15px;
+        font-size: 1.25rem;
+
+    }
+
+    header li:hover {
+
+        transform: translateY(3px);
+
+    }
+
+}
+
+.content{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 25px;
+
+}
+
+.block{
+
+    border: 1px solid black;
+    box-shadow: 5px 10px #703000;
+    background: #f4bf80;
+    padding: 0 10px 0 10px;
+
+}
+
+#onas{
+
+    text-align: center;
+    margin-top: 30px;
+
+}
