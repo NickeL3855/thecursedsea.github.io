@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Ruslan+Display&display=swap" rel="stylesheet">
-    <link href="style_v5.css" rel="stylesheet" type="text/css">
+    <link href="style_v6.css" rel="stylesheet" type="text/css">
 
 </head>
 
@@ -24,7 +24,7 @@
             <ul>
 
                 <li><a href="#onas">О нас</a></li>
-                <li><a href="">Участники</a></li>
+                <li><a href="#members">Участники</a></li>
                 <li><a href="">Архив</a></li>
 
             </ul>
@@ -87,7 +87,34 @@
 
         </div>
 
+        <h2 id="members">Наши участники</h2>
+
     </article>
+
+    <script>
+
+        async function takeJson(){
+
+            const requestUrl = "data.json";
+            const request = new Request(requestUrl);
+            const response = await fetch(request);
+            const memberObj = response.json();
+
+            populateMembers(memberObj);
+
+        }
+
+        function populateMembers(memberObj){
+
+            const low = memberObj.youth;
+
+            console.log(low);
+
+        }
+
+        takeJson();
+
+    </script>
 
 </body>
 
