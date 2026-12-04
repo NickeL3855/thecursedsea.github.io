@@ -18,6 +18,13 @@ li, h2, h3{
 
 }
 
+h1, h2, h3{
+
+    text-shadow: 2px 4px #b07040;
+    padding-bottom: 10px;
+
+}
+
 h2{
 
     font-size: 1.75rem;
@@ -27,6 +34,7 @@ h2{
 h3{
 
     font-size: 1.5rem;
+    border-bottom: 2px solid #703000;
 
 }
 
