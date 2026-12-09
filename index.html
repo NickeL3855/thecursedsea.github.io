@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Ruslan+Display&display=swap" rel="stylesheet">
-    <link href="style_v6.css" rel="stylesheet" type="text/css">
+    <link href="style_v7.css" rel="stylesheet" type="text/css">
 
 </head>
 
@@ -87,34 +87,28 @@
 
         </div>
 
-        <h2 id="members">Наши участники</h2>
+        <div class="block">
+
+            <h2>Колесо фортуны</h2>
+
+            <p>Что это такое и как оно работает?</p>
+            <p>Если ты не знаешь чем занятся в море, попробуй покрутить колесо и узнать, какое задание тебе выпадет.</p>
+
+            <div class="randomTask">
+
+                <p id="what"></p>
+                <p id="where"></p>
+                <p id="size"></p>
+                <p id="note"></p>
+                <button id="submit">Прокрутить</button>
+
+            </div>
+
+        </div>
 
     </article>
 
-    <script>
-
-        async function takeJson(){
-
-            const requestUrl = "data.json";
-            const request = new Request(requestUrl);
-            const response = await fetch(request);
-            const memberObj = response.json();
-
-            populateMembers(memberObj);
-
-        }
-
-        function populateMembers(memberObj){
-
-            const low = memberObj.youth[0];
-
-            console.log(low);
-
-        }
-
-        takeJson();
-
-    </script>
+    <script src="script_v3.js"></script>
 
 </body>
 
