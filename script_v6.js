@@ -9,24 +9,43 @@ async function playersData(){
 
 }
 
-function populatePlayers(dataObj) {
+function populatePlayers(dataObj){
 
-    const sotPlayersPart = document.getElementById("sotPlayers");
+    const onlineP = document.getElementById("playersOnline");
+    const onlineP1 = document.getElementById("playersOnline1");
+    const onlineP2 = document.getElementById("playersOnline2");
+    const onlineP3 = document.getElementById("playersOnline3");
 
-    sotPlayersPart.innerHTML = "";
+    let num = 1;
 
-    for (const member of dataObj.members) {
-        if (member.status === "online" && member.game?.name === "Sea of Thieves") {
+    for (const member of dataObj.members){
 
-            const sotPlayer = document.createElement("div");
+        const playerCard = document.createElement("div");
+        playerCard.className = "player";
+        const playerName = document.createElement("h4");
+        const avatarka = document.createElement("img");
+        avatarka.src = member.avatar_url;
+        avatarka.className = "playerAvatar";
+        playerName.textContent = member.username;
 
-            const title = document.createElement("h3");
-            title.textContent = member.username;
+        playerCard.appendChild(playerName);
+        playerCard.appendChild(avatarka);
 
-            sotPlayer.appendChild(title);
-            sotPlayersPart.appendChild(sotPlayer);
+        if (num === 1){
+            onlineP1.appendChild(playerCard);
         }
+        else if (num === 2){
+            onlineP2.appendChild(playerCard);
+        }
+        else if (num === 3){
+            onlineP3.appendChild(playerCard);
+            num = 0;
+        }
+
+        num += 1;
+
     }
+
 }
 
 playersData();

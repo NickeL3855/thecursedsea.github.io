@@ -52,7 +52,7 @@ button:hover{
 
 body{
 
-    background: linear-gradient(#ffeedd, #af9e8d);
+    background: linear-gradient(#ffeedd, #ddbb99);
 
 }
 
@@ -134,6 +134,32 @@ a:hover{
 a p{
 
     transition: 0.3s;
+
+}
+
+.player{
+
+    border: 2px solid black;
+    margin: 20px 0 20px 0;
+    padding: 10px;
+    box-shadow: 5px 10px #703000;
+    background: #f4bf80;
+
+}
+
+#playersOnline{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 40px;
+
+}
+
+.playerAvatar{
+
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 100%;
 
 }
 
