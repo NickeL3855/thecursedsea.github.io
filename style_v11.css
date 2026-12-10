@@ -155,11 +155,24 @@ a p{
 
 }
 
+.userInfo{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
 .playerAvatar{
 
     width: 50px;
-    border: 2px solid black;
+    border: 3px solid black;
     border-radius: 100%;
+
+}
+
+.playerSOTAvatar{
+
+    border: 3px solid green;
 
 }
 
@@ -261,6 +274,12 @@ header li:hover{
     }
 
     .randomTask{
+
+        display: block;
+
+    }
+
+    #playersOnline{
 
         display: block;
 

@@ -11,7 +11,9 @@ async function playersData(){
 
 function populatePlayers(dataObj){
 
-    const onlineP = document.getElementById("playersOnline");
+    const membersOnline = document.getElementById("membersOnline");
+    membersOnline.textContent = `Участников в сети: ${dataObj.presence_count}`;
+
     const onlineP1 = document.getElementById("playersOnline1");
     const onlineP2 = document.getElementById("playersOnline2");
     const onlineP3 = document.getElementById("playersOnline3");
@@ -24,12 +26,27 @@ function populatePlayers(dataObj){
         playerCard.className = "player";
         const playerName = document.createElement("h4");
         const avatarka = document.createElement("img");
+        const userInfo = document.createElement("div");
+
+        userInfo.className = "userInfo";
         avatarka.src = member.avatar_url;
         avatarka.className = "playerAvatar";
         playerName.textContent = member.username;
 
-        playerCard.appendChild(playerName);
-        playerCard.appendChild(avatarka);
+        if (member.status === "online" && member.game?.name === "Sea of Thieves"){
+
+            avatarka.style.borderColor = "yellow";
+            playerName.style.color = "yellow";
+            console.log(member.username);
+
+        }
+
+        userInfo.appendChild(avatarka);
+        userInfo.appendChild(playerName);
+
+        playerCard.appendChild(userInfo);
+
+
 
         if (num === 1){
             onlineP1.appendChild(playerCard);
@@ -49,6 +66,9 @@ function populatePlayers(dataObj){
 }
 
 playersData();
+
+
+
 
 let taskWhat = ["Прокачка Златодержцев", "Прокачка Ордена Душ", "Прокачка Торгового Союза", "Прокачка Сокровищ Афины", "Прокачка Костей Жнеца", "Прокачка Братства Охотников", "Прохождение ивентов", "Штурм сервера", "Выполнение достижений", "Помощь новичкам"];
 let taskWhere = ["Берега Изобилия", "Дикие Земли", "Древние Острова", "Дьявольская Глотка", "Где угодно"];
