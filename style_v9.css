@@ -52,7 +52,7 @@ button:hover{
 
 body{
 
-    background: #ffeedd;
+    background: linear-gradient(#ffeedd, #af9e8d);
 
 }
 
@@ -105,13 +105,14 @@ header nav{
 
     text-decoration: none;
     margin: auto 0 auto auto;
+    display: flex;
 
 }
 
 header li{
 
     list-style: none;
-    margin: 3px 0 3px 0;
+    margin: 7px 0 7px 0;
     transition: 0.3s;
     font-size: 1.25rem;
 
