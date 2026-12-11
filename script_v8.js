@@ -45,11 +45,20 @@ function populatePlayers(dataObj){
 
                 if (member.status === "online" && member.game?.name === "Sea of Thieves"){
 
-                    avatarka.style.borderColor = "yellow";
-                    playerName.style.color = "yellow";
-                    console.log(member.username);
+                    avatarka.style.borderColor = "Yellow";
+                    playerName.style.color = "Yellow";
+		    playerCard.style.borderColor = "Yellow";
+		    playerCard.style.boxShadow = "5px 10px GoldenRod";
 
-                }
+                } else if (member.status === "idle"){
+
+			playerCard.style.background = "OldLace";
+			playerCard.style.borderColor = "Slategray";
+			playerName.style.color = "Slategray";
+			avatarka.style.borderColor = "Slategray";
+			playerCard.style.boxShadow = "5px 10px Slategray";
+
+		}
 
                 userInfo.appendChild(avatarka);
                 userInfo.appendChild(playerName);
