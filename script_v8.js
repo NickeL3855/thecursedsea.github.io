@@ -37,6 +37,7 @@ function populatePlayers(dataObj){
                 const playerName = document.createElement("h4");
                 const avatarka = document.createElement("img");
                 const userInfo = document.createElement("div");
+                const activity = document.createElement("h4");
 
                 userInfo.className = "userInfo";
                 avatarka.src = member.avatar_url;
@@ -45,22 +46,22 @@ function populatePlayers(dataObj){
 
                 if (member.status === "online" && member.game?.name === "Sea of Thieves"){
 
-                    avatarka.style.borderColor = "Yellow";
-                    playerName.style.color = "Yellow";
-		    playerCard.style.borderColor = "Yellow";
-		    playerCard.style.boxShadow = "5px 10px GoldenRod";
-
+                    activity.textContent = "Играет в Sea of Thieves";
+                    activity.style.color = "darkgreen";
+                    
                 } else if (member.status === "idle"){
+                    
 
-			playerCard.style.background = "OldLace";
-			playerCard.style.borderColor = "Slategray";
-			playerName.style.color = "Slategray";
-			avatarka.style.borderColor = "Slategray";
-			playerCard.style.boxShadow = "5px 10px Slategray";
+			        playerCard.style.background = "OldLace";
+			        playerCard.style.borderColor = "Slategray";
+			        playerName.style.color = "Slategray";
+			        avatarka.style.borderColor = "Slategray";
+			        playerCard.style.boxShadow = "5px 10px Slategray";
 
-		}
+		        }
 
                 userInfo.appendChild(avatarka);
+                userInfo.appendChild(activity);
                 userInfo.appendChild(playerName);
 
                 playerCard.appendChild(userInfo);
