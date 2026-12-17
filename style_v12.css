@@ -166,6 +166,13 @@ a{
 
 }
 
+#membersOnline{
+
+    border-bottom: 2px solid #703000;
+    padding-bottom: 30px;
+
+}
+
 .userInfo{
 
     display: flex;
@@ -176,8 +183,10 @@ a{
 .playerAvatar{
 
     width: 50px;
+    height: 50px;
     border: 3px solid black;
     border-radius: 100%;
+    margin: auto 0 auto 0;
 
 }
 
@@ -229,6 +238,8 @@ header li:hover{
 #onas{
 
     margin-top: 30px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #703000;
 
 }
 
